@@ -1,0 +1,4 @@
+Cuaderno Jupyter para extraer datos desde la API de MOVERTIS para gestión de flotas, y herramienta para caja de procesos de QGIS que permite gestionar esa información.
+Los datos se extraen puntualmente en csv. Se puede modificar el cuaderno para automatizarlo, extraerlos diariamente y llevarlos a una BBDD desde la que se puedan utilizar en local.
+El script para la caja de herramientas de procesos de QGIS facilita el análisis del registro de posiciones para los datos extraidos, principalmente para detectar los lugares donde ha estado detenido un vehículo durante cierto tiempo.
+Tiene utilidad en gestión de flotas de vehículos de mantenimiento (ubicación de lugares de reparación de averías), camiones de limpieza de alcantarillado (pozos de registro de redes limpiadas, con tiempos de dentención proporcionales a la parada efectuada), etc.
